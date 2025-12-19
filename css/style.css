@@ -1,0 +1,12 @@
+header{
+    position: relative;
+    top: 0px;
+    border : 2px solid black;
+    padding: 5px;
+    width: 100vw;
+    display: flex;
+}
+body{
+   background-image: url('../img/route.mp4');/*url comme d'habitude*/
+   background-size: cover;
+}
